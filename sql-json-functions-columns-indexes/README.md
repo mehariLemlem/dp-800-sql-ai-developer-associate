@@ -25,7 +25,7 @@ The scripts target SQL Server 2017+ and Azure SQL Database. Some optional featur
 
 ```text
 sql-json-functions-columns-indexes/
-├── README.md
+├── README.md |
 ├── docs/
 │   ├── practice-checklist.md
 │   └── portfolio-deliverables.md
